@@ -9,11 +9,22 @@ app = FastAPI(
     debug=settings.DEBUG
 )
 
+# app.add_middleware(
+#     CORSMiddleware,
+#     allow_origins=[
+#         origin.strip()
+#         for origin in settings.CORS_ORIGINS.split(",")
+#     ],
+#     allow_credentials=True,
+#     allow_methods=["*"],
+#     allow_headers=["*"],
+# )
 app.add_middleware(
     CORSMiddleware,
     allow_origins=[
-        origin.strip()
+        origin.strip().strip('"').strip("'")
         for origin in settings.CORS_ORIGINS.split(",")
+        if origin.strip()
     ],
     allow_credentials=True,
     allow_methods=["*"],

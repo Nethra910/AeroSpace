@@ -1,6 +1,6 @@
 
 from fastapi import APIRouter
-from backend.api.v1.endpoints import health, news, content, auth, team_members, board_members, users,research_papers
+from backend.api.v1.endpoints import health, news, content, auth, team_members, board_members, users,research_papers,admin_chat
 
 api_router = APIRouter()
 
@@ -51,3 +51,8 @@ api_router.include_router(
     tags=["Public Research Papers"]
 )
 
+api_router.include_router(
+    admin_chat.router,
+    prefix="/admin/chat",
+    tags=["Admin Chatbot"]
+)

@@ -21,6 +21,9 @@ class Settings(BaseSettings):
     CLOUDINARY_API_KEY: str
     CLOUDINARY_API_SECRET: str
 
+    CHATBOT_API_URL: str
+    CHATBOT_ADMIN_API_KEY: str
+
     CORS_ORIGINS: str = "http://localhost:5173"
 
     model_config = SettingsConfigDict(
