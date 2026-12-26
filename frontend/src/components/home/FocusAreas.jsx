@@ -11,11 +11,6 @@ const focusAreas = [
     description:
       "Exploring emerging technologies through research and experimentation.",
   },
-  {
-    title: "Advanced Simulation",
-    description:
-      "Using simulation and computational technologies to explore aerospace systems.",
-  },
 ];
 
 function FocusAreas() {

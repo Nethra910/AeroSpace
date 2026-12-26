@@ -28,11 +28,6 @@ const researchAreas = [
     description:
       "Exploring emerging technologies through research and experimentation.",
   },
-  {
-    title: "Advanced Simulation",
-    description:
-      "Using simulation and computational technologies to explore aerospace systems.",
-  },
 ];
 
 const profile = [
@@ -95,8 +90,8 @@ function Research() {
             scientific inquiry with published work that anyone can read.
           </p>
           <Placeholder>
-            A detailed organisational overview, including history, structure
-            and leadership, will be added once provided by the organisation.
+            A detailed organisational overview, including history, structure and
+            leadership, will be added once provided by the organisation.
           </Placeholder>
         </Reveal>
       </div>

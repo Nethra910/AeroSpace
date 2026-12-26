@@ -18,7 +18,6 @@ import ParentCompany from "../pages/ParentCompany";
 import Research from "../pages/Research";
 import PublishedPapers from "../pages/PublishedPapers";
 import ResearchPaperDetails from "../pages/ResearchPaperDetails";
-import Simulation from "../pages/Simulation";
 import NewsDetails from "../pages/NewsDetails";
 import TeamManagement from "../pages/admin/TeamManagement";
 import BoardMemberManagement from "../pages/admin/BoardMemberManagement";
@@ -61,7 +60,6 @@ function AppRoutes() {
         />
         <Route path="/my-submissions" element={<MySubmissions />} />
 
-        <Route path="/simulation" element={<Simulation />} />
         <Route path="/profile" element={<UserProfile />} />
       </Route>
 
